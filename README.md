@@ -33,9 +33,13 @@ Designed for personal planning, everyday organisation, goal setting and creating
 
 ✧ PRODUCT PREVIEW
 
-Explore the promotional images and selected diary previews in this repository.
+## ✨ PRODUCT GALLERY
 
-The complete diary PDF is not included in this repository.
+![Luxury Diary Cover](assets/your-cover-filename.png)
+
+![Diary Preview 1](assets/your-preview-filename.png)
+
+![Diary Preview 2](assets/your-second-preview-filename.png)
 
 ✧ SHOP THE CREATIVE DESK
 
