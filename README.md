@@ -35,11 +35,20 @@ Designed for personal planning, everyday organisation, goal setting and creating
 
 ## ✨ PRODUCT GALLERY
 
-![Luxury Diary Cover](assets/your-cover-filename.png)
-
-![Diary Preview 1](assets/your-preview-filename.png)
-
-![Diary Preview 2](assets/your-second-preview-filename.png)
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="assets/gumroad_title_600x600.jpg" alt="Luxury Planner cover" width="280"><br><strong>Luxury Planner Cover</strong></td>
+    <td align="center" width="50%"><img src="assets/file_000000001aa082118d99b26ccc394e4e.png" alt="Yearly overview, contents and welcome page preview" width="280"><br><strong>A Year, Beautifully Organised</strong></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="assets/Screenshot_20261213_112343_Drive.jpg" alt="Diary contents and monthly overview" width="280"><br><strong>Contents &amp; Monthly Overview</strong></td>
+    <td align="center" width="50%"><img src="assets/Screenshot_20261213_112311_Drive.jpg" alt="Money section divider" width="280"><br><strong>Money — Budget, Savings &amp; Spending</strong></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="assets/Screenshot_20261213_112305_Drive.jpg" alt="Savings goals tracker page" width="280"><br><strong>Savings Goals &amp; Progress</strong></td>
+    <td align="center" width="50%"><img src="assets/Screenshot_20261213_151505_Drive.jpg" alt="Weekly meal planning page" width="280"><br><strong>Thoughtful Weekly Meal Planning</strong></td>
+  </tr>
+</table>
 
 ✧ SHOP THE CREATIVE DESK
 
